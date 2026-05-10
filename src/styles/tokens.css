@@ -1,0 +1,48 @@
+:root {
+  /* === GlowCraft Brand Palette (copied from marketing site) === */
+  --gold: #9a7b3a;
+  --gold-dim: #7a6230;
+  --gold-faint: rgba(154, 123, 58, 0.1);
+  --bg: #faf8f5;
+  --bg-raised: #f4f0ea;
+  --bg-card: rgba(0, 0, 0, 0.025);
+  --surface: rgba(0, 0, 0, 0.04);
+  --border: rgba(0, 0, 0, 0.08);
+  --border-gold: rgba(154, 123, 58, 0.22);
+  --text: #1c1814;
+  --text-muted: rgba(28, 24, 20, 0.52);
+  --text-dim: rgba(28, 24, 20, 0.32);
+
+  /* === Admin additions === */
+  --success: #4a7c59;
+  --success-faint: rgba(74, 124, 89, 0.1);
+  --danger: #a04444;
+  --danger-faint: rgba(160, 68, 68, 0.1);
+  --warning: #a07030;
+  --warning-faint: rgba(160, 112, 48, 0.1);
+
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+  --radius-input: 10px;
+  --radius-modal: 20px;
+
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-gold: 0 4px 20px rgba(154, 123, 58, 0.35);
+  --shadow-modal: 0 24px 60px rgba(0, 0, 0, 0.18);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+
+  --sidebar-width: 240px;
+  --bottombar-height: 64px;
+  --transition: 0.2s ease;
+}

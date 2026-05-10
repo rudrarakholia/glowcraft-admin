@@ -1,0 +1,34 @@
+.form { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.soap { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 300; }
+
+.current { font-size: 0.88rem; color: var(--text-muted); }
+.current strong { color: var(--text); font-weight: 400; }
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+
+.label {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.input {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-input);
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  color: var(--text);
+  width: 100%;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-faint);
+}
+
+.actions { display: flex; justify-content: flex-end; gap: var(--space-3); }

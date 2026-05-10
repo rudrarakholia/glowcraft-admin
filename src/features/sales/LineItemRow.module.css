@@ -1,0 +1,127 @@
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+  transition: border-color var(--transition);
+}
+
+.hasError { border-color: var(--danger); background: var(--danger-faint); }
+
+.soapInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.thumb {
+  width: 44px;
+  height: 58px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--gold-faint);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb em { font-family: var(--font-serif); font-style: italic; font-size: 1.4rem; color: var(--border-gold); }
+
+.details { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.name { font-size: 0.95rem; font-weight: 400; color: var(--text); }
+.stock { font-size: 0.75rem; color: var(--text-dim); }
+.stockErr { font-size: 0.78rem; color: var(--danger); }
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.qtyWrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.qtyBtn {
+  width: 36px;
+  height: 36px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qtyBtn:hover:not(:disabled) { background: var(--gold-faint); color: var(--gold); }
+.qtyBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.qtyInput {
+  width: 44px;
+  height: 36px;
+  border: none;
+  text-align: center;
+  font-size: 0.9rem;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: transparent;
+}
+.qtyInput:focus { outline: none; }
+
+.priceWrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-input);
+  overflow: hidden;
+  background: var(--bg-card);
+}
+
+.pricePrefix {
+  padding: 0 8px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.priceInput {
+  width: 80px;
+  height: 36px;
+  border: none;
+  font-size: 0.9rem;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: transparent;
+  padding-right: 8px;
+}
+.priceInput:focus { outline: none; }
+
+.lineTotal {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--gold-dim);
+  min-width: 64px;
+  text-align: right;
+  flex: 1;
+}
+
+.removeBtn {
+  color: var(--text-dim);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: color var(--transition), background var(--transition);
+  flex-shrink: 0;
+}
+.removeBtn:hover { color: var(--danger); background: var(--danger-faint); }

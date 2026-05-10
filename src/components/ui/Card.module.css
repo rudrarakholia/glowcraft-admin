@@ -1,0 +1,23 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-5);
+}
+
+.glass {
+  background: rgba(250, 248, 245, 0.72);
+  backdrop-filter: blur(20px) saturate(1.6);
+  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  border-color: var(--border-gold);
+}
+
+.hover {
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+}
+.hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}

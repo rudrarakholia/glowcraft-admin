@@ -1,0 +1,130 @@
+.page {
+  padding: var(--space-5);
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+@media (max-width: 640px) { .statsGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 400px) { .statsGrid { grid-template-columns: 1fr; } }
+
+.statCard { display: flex; flex-direction: column; }
+
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-3); }
+
+.sectionTitle {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.viewAll {
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.alertList { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.alertRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+.alertRow:hover { border-color: var(--border-gold); }
+
+.alertThumb {
+  width: 36px;
+  height: 48px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--gold-faint);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.alertThumb img { width: 100%; height: 100%; object-fit: cover; }
+.alertThumb em { font-family: var(--font-serif); font-style: italic; font-size: 1rem; color: var(--border-gold); }
+
+.alertName { flex: 1; font-size: 0.9rem; color: var(--text); }
+
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+@media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+
+.saleList { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.saleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color var(--transition);
+  flex-wrap: wrap;
+}
+.saleRow:hover { border-color: var(--border-gold); }
+
+.saleInfo { display: flex; flex-direction: column; gap: 2px; }
+.saleName { font-size: 0.88rem; color: var(--text); }
+.saleDate { font-size: 0.72rem; color: var(--text-dim); }
+
+.saleMeta { display: flex; align-items: center; gap: var(--space-2); }
+.saleTotal { font-size: 0.88rem; color: var(--gold-dim); font-weight: 400; }
+
+.topList { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+.topRow:hover { border-color: var(--border-gold); }
+
+.topRank { width: 20px; font-size: 0.72rem; color: var(--text-dim); text-align: center; }
+.topThumb { width: 28px; height: 37px; border-radius: 5px; overflow: hidden; background: var(--gold-faint); flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.topThumb img { width: 100%; height: 100%; object-fit: cover; }
+.topThumb em { font-family: var(--font-serif); font-style: italic; font-size: 0.8rem; color: var(--border-gold); }
+.topName { flex: 1; font-size: 0.88rem; color: var(--text); }
+.topQty { font-size: 0.75rem; color: var(--text-muted); }
+
+.empty { font-size: 0.85rem; color: var(--text-muted); }
+
+.center { display: flex; justify-content: center; align-items: center; min-height: 300px; }

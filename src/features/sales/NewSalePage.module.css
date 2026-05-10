@@ -1,0 +1,101 @@
+.page {
+  padding: var(--space-5);
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  /* Extra bottom padding for the sticky summary bar on mobile */
+  padding-bottom: calc(100px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 721px) {
+  .page { padding-bottom: var(--space-7); }
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+.formCol { display: flex; flex-direction: column; gap: var(--space-5); }
+
+.section { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.sectionTitle {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.15rem;
+  color: var(--text);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.items { display: flex; flex-direction: column; gap: var(--space-3); }
+
+.addItemBtn { align-self: flex-start; }
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+@media (max-width: 480px) { .metaGrid { grid-template-columns: 1fr; } }
+
+.paymentToggle { display: flex; flex-direction: column; gap: 6px; }
+
+.miniLabel {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.toggleBtns {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  width: fit-content;
+}
+
+.toggleBtn {
+  padding: 8px 20px;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+}
+
+.toggleActive {
+  background: var(--gold);
+  color: #fff;
+}
+
+.togglePending {
+  background: var(--warning);
+  color: #fff;
+}
+
+.summaryCol { }
+
+@media (max-width: 720px) {
+  .summaryCol { display: none; }
+}

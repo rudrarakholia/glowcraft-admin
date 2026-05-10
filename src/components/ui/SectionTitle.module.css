@@ -1,0 +1,12 @@
+.title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.title em {
+  font-style: italic;
+  color: var(--gold);
+}

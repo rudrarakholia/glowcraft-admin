@@ -1,0 +1,41 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.gold {
+  background: var(--gold-faint);
+  color: var(--gold-dim);
+  border: 1px solid var(--border-gold);
+}
+
+.success {
+  background: var(--success-faint);
+  color: var(--success);
+  border: 1px solid rgba(74, 124, 89, 0.2);
+}
+
+.danger {
+  background: var(--danger-faint);
+  color: var(--danger);
+  border: 1px solid rgba(160, 68, 68, 0.2);
+}
+
+.warning {
+  background: var(--warning-faint);
+  color: var(--warning);
+  border: 1px solid rgba(160, 112, 48, 0.2);
+}
+
+.neutral {
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
